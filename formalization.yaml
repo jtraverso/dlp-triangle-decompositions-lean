@@ -1,0 +1,81 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Triangle decompositions of two-dimensional simplicial complexes"
+  description: >-
+    A Lean formalization of the fractional region, the fractional and integral
+    Steiner triple system consequences, and the extremal constructions of
+    Delcourt, Lesgourgues and Postle.
+  authors: ["Juan Pablo Traverso Gianini"]
+  responsible_maintainers: ["Juan Pablo Traverso Gianini"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C70", "05C65"]
+
+sources:
+  - title: "Triangle decompositions of two-dimensional simplicial complexes"
+    authors: ["Michelle Delcourt", "Thomas Lesgourgues", "Luke Postle"]
+    id: "doi:10.48550/arXiv.2611.28360"
+    type: "preprint"
+    location: "arXiv:2611.28360v1, Theorem 1.4, Corollaries 1.5 and 1.6, Propositions 1.7, 4.1 and 4.2"
+    relationship: "formalizes"
+    license: "arXiv.org perpetual non-exclusive license"
+    author_endorsement: "other"
+    note: "The development records no source-author endorsement."
+  - title: "Towards a high-dimensional Dirac's theorem"
+    authors: ["Hyunwoo Lee"]
+    id: "doi:10.48550/arXiv.2310.15909"
+    type: "preprint"
+    location: "arXiv:2310.15909v2, homogeneous case of the cover-down and absorption argument"
+    relationship: "adapts"
+    author_endorsement: "other"
+    note: "The homogeneous cover-down and absorption are adapted for the proof of DLP Corollary 1.6."
+
+related_formalizations:
+  - id: "https://github.com/jtraverso/nash-williams-lean/tree/2603197abdbf0a600ec663f6f046f70fbd209d4a"
+    relationship: "builds-on"
+    note: "The finite Farkas lemma and the spread version of Dirac's matching lemma are reused."
+  - id: "https://github.com/jtraverso/physical-typed-absorption/tree/9d36e80d75d81d9eabbfacd370dc4394b54e3d52"
+    relationship: "builds-on"
+    note: "The integral proof uses the typed triangle model, finite sampling and approximate packing."
+
+status:
+  scope: >-
+    Six results of DLP v1 are compared. Intermediate proof formulations may
+    differ from the preprint. The entry covers the proved results listed
+    above. Conjecture 1.1 and the questions and suggestions of Section 5
+    remain outside its scope.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["ChatGPT/Codex (OpenAI)"]
+      framework: "Codex (OpenAI)"
+      tool_setup: >-
+        Assisted in proof construction, compilation and axiom auditing, and in
+        preparing the Challenge and Solution interfaces.
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine and API"
+      prompting_notes: "Natural-language instructions in Spanish."
+
+fidelity:
+  divergences: >-
+    Vertex types in the eventual statements range over universe zero. For the
+    fractional threshold the graph is the two-shadow. The Steiner triple system
+    is expressed as permitted triples covering each edge of the complete graph
+    exactly once. Equitable tripartitions are represented by part sizes and
+    canonical vertex labels. An exact rational certificate replaces the
+    derivative argument in Proposition 3.4. The proof of Corollary 1.6 adapts
+    Lee's method to the homogeneous case.
+
+review:
+  status: "agent-reviewed"
+  reviewers: ["ChatGPT/Codex (OpenAI)"]

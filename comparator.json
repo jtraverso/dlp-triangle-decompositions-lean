@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "DLP.Palomar.theorem_1_4",
+    "DLP.Palomar.corollary_1_5",
+    "DLP.Palomar.corollary_1_6",
+    "DLP.Palomar.proposition_1_7",
+    "DLP.Palomar.proposition_4_1",
+    "DLP.Palomar.proposition_4_2"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
