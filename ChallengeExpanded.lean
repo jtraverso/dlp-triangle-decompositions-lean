@@ -168,17 +168,6 @@ def maxMissingCodegree (C : Complex V) : ℕ :=
 
 noncomputable def preliminaryCubic (x : ℝ) : ℝ := 8*x^3-22*x^2+10*x-1
 
-def LocalSTSBound (ε c : ℝ) : Prop :=
-  ∃ N : ℕ, ∀ {V : Type} [Fintype V] [DecidableEq V] (C : Complex V),
-    N ≤ Fintype.card V →
-    (∀ v, (1 - ε) * (C.order - 1) ≤ C.degree v) →
-    (∀ u v, C.graph.Adj u v → c * (C.order - 2) ≤ ((C.link u v).card : ℝ)) → Fractional C
-
-def fractionalSTSThreshold (ε : ℝ) : ℝ := sInf {c : ℝ | c ∈ Set.Icc 0 1 ∧ LocalSTSBound ε c}
-
-def fractionalSTSLowerEnvelope : ℝ :=
-  sInf {c : ℝ | c ∈ Set.Icc 0 1 ∧ ∃ ε ∈ Set.Ioo (0 : ℝ) 1, LocalSTSBound ε c}
-
 def edgeSum (C : DLP.Complex V) (φ : Sym2 V → ℝ) : ℝ := by
   classical
   exact ∑ u, ∑ v, if C.graph.Adj u v then φ s(u, v) else 0
@@ -220,8 +209,9 @@ theorem dense_iff_minDegree_maxMissing (C : Complex V) [Nonempty V]
   sorry
 
 theorem fractional_sts_right_limit_bounds :
-    Tendsto fractionalSTSThreshold (𝓝[Set.Ioi (0 : ℝ)] 0) (𝓝 fractionalSTSLowerEnvelope) ∧
-    2/3 ≤ fractionalSTSLowerEnvelope ∧ fractionalSTSLowerEnvelope ≤ 73/100 := by
+    ∃ θ : ℝ,
+      Tendsto (fun ε => sInf {c : ℝ | c ∈ Set.Icc 0 1 ∧ STSShadowBound ε c})
+        (𝓝[Set.Ioi (0 : ℝ)] 0) (𝓝 θ) ∧ 2/3 ≤ θ ∧ θ ≤ 73/100 := by
   sorry
 
 theorem preliminaryCubic_root :
