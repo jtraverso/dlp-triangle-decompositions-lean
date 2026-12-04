@@ -1,13 +1,27 @@
 {
-  "challenge_module": "Challenge",
-  "solution_module": "Solution",
+  "challenge_module": "ChallengeExpanded",
+  "solution_module": "SolutionExpanded",
   "theorem_names": [
     "DLP.Palomar.theorem_1_4",
     "DLP.Palomar.corollary_1_5",
     "DLP.Palomar.corollary_1_6",
     "DLP.Palomar.proposition_1_7",
     "DLP.Palomar.proposition_4_1",
-    "DLP.Palomar.proposition_4_2"
+    "DLP.Palomar.proposition_4_2",
+    "DLP.Palomar.Expanded.lemma_2_2",
+    "DLP.Palomar.Expanded.proposition_2_3",
+    "DLP.Palomar.Expanded.lemma_2_4",
+    "DLP.Palomar.Expanded.theorem_1_4_triangular_domain",
+    "DLP.Palomar.Expanded.triangularDomain_zero_iff",
+    "DLP.Palomar.Expanded.missing_eq_common_sub_codegree",
+    "DLP.Palomar.Expanded.dense_iff_minDegree_maxMissing",
+    "DLP.Palomar.Expanded.fractional_sts_right_limit_bounds",
+    "DLP.Palomar.Expanded.preliminaryCubic_root",
+    "DLP.Palomar.Expanded.inDomain_preliminary_region",
+    "DLP.Palomar.Expanded.construction",
+    "DLP.Palomar.Expanded.density_line",
+    "DLP.Palomar.Expanded.fixed_t_limit",
+    "DLP.Palomar.Expanded.two_weight_boundary"
   ],
   "permitted_axioms": [
     "propext",

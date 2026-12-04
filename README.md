@@ -15,11 +15,18 @@ A two-dimensional complex is a simple graph with a family of permitted triangles
 
 The fractional proof uses the finite duality argument and discharging. It retains the transfer inequality of Proposition 3.3 with corrections to intermediate estimates and proves Proposition 3.4 with an exact rational certificate. The integral proof verifies the homogeneous cover-down and terminal absorption used for the Steiner-system conclusion, drawing on Lee's construction. Conjecture 1.1 and the questions in Section 5 are outside the scope of this entry. [Lee, arXiv:2310.15909v2](https://arxiv.org/html/2310.15909v2)
 
+## Additional compared statements
+
+- Section 1. The normalized triangular domain, its zero-intercept case, and the degree and missing-codegree conventions. The preliminary cubic has a unique root in its stated interval, and the density condition using that root implies fractional decomposability.
+- Sections 1.2 and 4.2. The fractional Steiner triple system threshold has a right-hand limit in the interval from two thirds to 0.73.
+- Section 2. Lemmas 2.2 and 2.4 and Proposition 2.3 with weights on the actual edge set and the sum over unordered edges.
+- Section 4.1. The construction with one positive edge removed, the identity for its normalized densities, and the fixed-subdivision limit. For a negative two-weight certificate the boundary inequality is strict.
+
 ## Reproduction
 
 ```sh
 lake exe cache get
-lake build Challenge Solution
+lake build ChallengeExpanded SolutionExpanded
 ```
 
-`Challenge.lean` imports Mathlib and states the compared results with deliberate proof placeholders. `Solution.lean` imports the proofs separately. The integral proof uses a pinned revision of PhysicalTypedAbsorption. The source inventory maps each packaged proof module to its original location in the local formalization.
+The root Comparator configuration selects twenty statements. ChallengeExpanded imports Mathlib and gives their statements with proof placeholders. SolutionExpanded imports the proved results. The integral proof uses a pinned revision of PhysicalTypedAbsorption. The source inventory maps the original proof modules to their sources.

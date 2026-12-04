@@ -6,7 +6,9 @@ project:
   description: >-
     A Lean formalization of the fractional region, the fractional and integral
     Steiner triple system consequences, and the extremal constructions of
-    Delcourt, Lesgourgues and Postle.
+    Delcourt, Lesgourgues and Postle. The expanded interface also covers dual
+    edge weights, density conventions, the fractional threshold lower bound,
+    the preliminary density region, and the two-weight obstruction.
   authors: ["Juan Pablo Traverso Gianini"]
   responsible_maintainers: ["Juan Pablo Traverso Gianini"]
   license: "Apache-2.0"
@@ -20,7 +22,7 @@ sources:
     authors: ["Michelle Delcourt", "Thomas Lesgourgues", "Luke Postle"]
     id: "doi:10.48550/arXiv.2611.28360"
     type: "preprint"
-    location: "arXiv:2611.28360v1, Theorem 1.4, Corollaries 1.5 and 1.6, Propositions 1.7, 4.1 and 4.2"
+    location: "arXiv:2611.28360v1, Theorem 1.4, Corollaries 1.5 and 1.6, Propositions 1.7, 4.1 and 4.2, plus statements and consequences from Sections 1–4"
     relationship: "formalizes"
     license: "arXiv.org perpetual non-exclusive license"
     author_endorsement: "other"
@@ -34,6 +36,13 @@ sources:
     author_endorsement: "other"
     note: "The homogeneous cover-down and absorption are adapted for the proof of DLP Corollary 1.6."
 
+  - title: "Books in graphs"
+    authors: ["Bela Bollobas", "Vladimir Nikiforov"]
+    id: "doi:10.48550/arXiv.math/0405080"
+    type: "preprint"
+    location: "Corollary 2, the book bound due to Edwards"
+    relationship: "adapts"
+
 related_formalizations:
   - id: "https://github.com/jtraverso/nash-williams-lean/tree/2603197abdbf0a600ec663f6f046f70fbd209d4a"
     relationship: "builds-on"
@@ -44,9 +53,9 @@ related_formalizations:
 
 status:
   scope: >-
-    Six results of DLP v1 are compared. Intermediate proof formulations may
-    differ from the preprint. The entry covers the proved results listed
-    above. Conjecture 1.1 and the questions and suggestions of Section 5
+    Twenty statements are compared. These include the six original results
+    and fourteen statements covering Sections 1–4. Intermediate proof
+    formulations may differ from the preprint. Conjecture 1.1 and the questions and suggestions of Section 5
     remain outside its scope.
   sorry_count: 0
   sorry_in_definitions: 0
